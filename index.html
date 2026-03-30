@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coram Électricité | Votre Électricien de Confiance à Rennes (35200)</title>
+    <meta name="description" content="Artisan électricien à Rennes. Dépannage rapide, installation, rénovation et mise aux normes. Travail soigné reconnu par nos clients (4.9/5). Devis gratuit.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            400: '#fbbf24',
+                            500: '#f59e0b', // Amber main
+                            600: '#d97706',
+                        },
+                        dark: {
+                            800: '#1e293b', // Slate 800
+                            900: '#0f172a', // Slate 900
+                            950: '#020617', // Slate 950
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom utilities */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 bg-gray-50 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header Sticky -->
+    <header class="fixed w-full top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo / Brand -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-lg bg-brand-500 flex items-center justify-center text-white text-xl shadow-lg shadow-brand-500/30">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-heading font-bold text-2xl text-dark-900 tracking-tight uppercase">Coram</h1>
+                        <p class="text-xs font-medium text-gray-500 tracking-wider uppercase">Électricité Générale</p>
+                    </div>
+                </div>
+                
+                <!-- CTA Desktop -->
+                <div class="hidden md:flex items-center gap-6">
+                    <div class="flex flex-col text-right">
+                        <span class="text-sm text-gray-500 font-medium">Intervention à Rennes</span>
+                        <a href="tel:0673293139" class="font-heading font-bold text-dark-900 hover:text-brand-600 transition-colors text-lg">06 73 29 31 39</a>
+                    </div>
+                    <a href="tel:0673293139" class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-600 text-white px-6 py-3 rounded-xl font-semibold shadow-lg shadow-brand-500/30 hover:shadow-brand-500/50 transform hover:-translate-y-0.5 transition-all duration-200 flex items-center gap-2">
+                        <i class="fa-solid fa-phone-volume animate-pulse"></i>
+                        Appeler maintenant
+                    </a>
+                </div>
+
+                <!-- CTA Mobile -->
+                <div class="md:hidden flex items-center">
+                    <a href="tel:0673293139" class="bg-brand-500 text-white p-3 rounded-full shadow-lg shadow-brand-500/30">
+                        <i class="fa-solid fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-dark-900">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://loremflickr.com/1920/1080/electrician" alt="Artisan Électricien en intervention" class="w-full h-full object-cover object-center opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-900/80 to-dark-900/40"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
+            <div class="max-w-3xl">
+                <!-- Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-brand-400 font-medium text-sm mb-6">
+                    <i class="fa-solid fa-star text-brand-400"></i>
+                    <span>Noté 4.9/5 par nos clients à Rennes</span>
+                </div>
+                
+                <!-- Headline (PAS: Problem -> Solution) -->
+                <h2 class="font-heading text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                    Pannes, coupures ou projets électriques à <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-brand-600">Rennes</span> ?
+                </h2>
+                
+                <!-- Subheadline -->
+                <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed font-light">
+                    Ne laissez pas une installation défectueuse gâcher votre quotidien. Chez <strong>Coram</strong>, nous intervenons rapidement pour sécuriser, dépanner et sublimer vos espaces. Un travail propre, soigné et parfaitement fonctionnel, garanti.
+                </p>
+                
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-start items-center md:items-start">
+                    <a href="tel:0673293139" class="w-full sm:w-auto text-center bg-brand-500 hover:bg-brand-600 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-[0_0_20px_rgba(245,158,11,0.4)] hover:shadow-[0_0_30px_rgba(245,158,11,0.6)] transform hover:-translate-y-1 transition-all duration-300">
+                        <i class="fa-solid fa-bolt mr-2"></i> Urgence Dépannage
+                    </a>
+                    <a href="#services" class="w-full sm:w-auto text-center bg-white/10 hover:bg-white/20 text-white backdrop-blur-md border border-white/20 px-8 py-4 rounded-xl font-semibold text-lg transition-all duration-300">
+                        Découvrir nos services
+                    </a>
+                </div>
+                
+                <!-- Trust Indicators -->
+                <div class="mt-12 flex flex-wrap items-center gap-6 text-sm text-gray-400 font-medium justify-center md:justify-start">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-brand-500"></i> Devis gratuit
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-brand-500"></i> Intervention rapide
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-check-circle text-brand-500"></i> Artisan qualifié
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h3 class="text-brand-600 font-bold tracking-wider uppercase text-sm mb-3">Notre Savoir-Faire</h3>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-dark-900 mb-6">Des solutions électriques adaptées à vos besoins</h2>
+                <p class="text-gray-600 text-lg">De la simple panne à la rénovation complète, nous mettons notre expertise à votre service pour des installations fiables et sécurisées.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/electrician,repair" alt="Dépannage électrique" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="w-12 h-12 bg-brand-500 rounded-lg flex items-center justify-center text-white text-xl mb-2 shadow-lg">
+                                <i class="fa-solid fa-triangle-exclamation"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-heading text-xl font-bold text-dark-900 mb-3 group-hover:text-brand-600 transition-colors">Dépannage & Urgence</h4>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Coupure de courant, disjoncteur qui saute, prises défectueuses ? Nous identifions l'origine de la panne et sécurisons votre installation dans les plus brefs délais.</p>
+                        <a href="tel:0673293139" class="inline-flex items-center font-semibold text-brand-600 hover:text-brand-700">
+                            Demander une intervention <i class="fa-solid fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/electrician,wiring" alt="Installation électrique et rénovation" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="w-12 h-12 bg-brand-500 rounded-lg flex items-center justify-center text-white text-xl mb-2 shadow-lg">
+                                <i class="fa-solid fa-plug"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-heading text-xl font-bold text-dark-900 mb-3 group-hover:text-brand-600 transition-colors">Installation & Rénovation</h4>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Ajout de nouvelles prises, mise aux normes des tableaux électriques, création de décors TV spécifiques. Un travail précis pour un confort optimal.</p>
+                        <a href="tel:0673293139" class="inline-flex items-center font-semibold text-brand-600 hover:text-brand-700">
+                            Obtenir un devis gratuit <i class="fa-solid fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300">
+                    <div class="relative h-56 overflow-hidden">
+                        <img src="https://loremflickr.com/800/600/electrician,lighting" alt="Éclairage et luminaires" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-dark-900/80 to-transparent"></div>
+                        <div class="absolute bottom-4 left-4">
+                            <div class="w-12 h-12 bg-brand-500 rounded-lg flex items-center justify-center text-white text-xl mb-2 shadow-lg">
+                                <i class="fa-regular fa-lightbulb"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="font-heading text-xl font-bold text-dark-900 mb-3 group-hover:text-brand-600 transition-colors">Éclairage & Luminaires</h4>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Remplacement d'équipements, installation de spots, création d'ambiances lumineuses. Nous mettons en valeur vos espaces avec du matériel de qualité.</p>
+                        <a href="tel:0673293139" class="inline-flex items-center font-semibold text-brand-600 hover:text-brand-700">
+                            Parler de votre projet <i class="fa-solid fa-arrow-right ml-2 text-sm transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-dark-900 text-white relative overflow-hidden">
+        <!-- Deco elements -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h3 class="text-brand-400 font-bold tracking-wider uppercase text-sm mb-3">Pourquoi Coram ?</h3>
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6 text-white">L'exigence au service de votre sécurité électrique</h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        Faire appel à un électricien nécessite une confiance absolue. Notre engagement : une transparence totale, une réactivité à toute épreuve, et un résultat "propre, soigné et précis" comme le soulignent nos clients.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-400 border border-white/10">
+                                <i class="fa-solid fa-stopwatch text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">Grande Réactivité</h4>
+                                <p class="text-gray-400 text-sm">Vincent, le patron, s'engage à intervenir rapidement. Pas de longues attentes pour vos dépannages critiques à Rennes et ses environs.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-400 border border-white/10">
+                                <i class="fa-solid fa-ruler-combined text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">Travail Soigné & Précis</h4>
+                                <p class="text-gray-400 text-sm">Le sens du détail est au cœur de chaque chantier. Des câbles bien rangés, des finitions impeccables et des équipements de qualité.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-400 border border-white/10">
+                                <i class="fa-solid fa-handshake text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-heading font-semibold text-xl mb-1">À l'écoute & Professionnel</h4>
+                                <p class="text-gray-400 text-sm">"Le courant passe bien". Nous prenons le temps de comprendre vos besoins réels avant toute intervention pour ne dépasser vos attentes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://loremflickr.com/800/800/electrician,tools" alt="Artisan électricien travaillant" class="rounded-2xl shadow-2xl relative z-10 border-4 border-dark-800">
+                    <div class="absolute -bottom-8 -left-8 bg-brand-500 rounded-2xl p-6 shadow-xl z-20 hidden md:block border-4 border-dark-900">
+                        <div class="text-4xl font-heading font-bold text-white mb-1">4.9<span class="text-xl">/5</span></div>
+                        <div class="flex text-white text-sm mb-2 gap-1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="text-brand-100 font-medium text-sm">Basé sur 11 avis clients certifiés</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h3 class="text-brand-600 font-bold tracking-wider uppercase text-sm mb-3">Témoignages</h3>
+                <h2 class="font-heading text-3xl md:text-4xl font-bold text-dark-900 mb-6">Ils nous ont fait confiance</h2>
+                <p class="text-gray-600 text-lg">Ne nous croyez pas sur parole, lisez ce que nos clients rennais disent de nos interventions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex text-brand-400 mb-4 gap-1 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed relative z-10">
+                        "Le résultat est exceptionnel : un travail propre, soigné, précis et parfaitement fonctionnel. Son sens du détail et son professionnalisme se ressentent dans chaque étape... Je recommande Coram sans aucune hésitation."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-50 pt-4">
+                        <img src="https://ui-avatars.com/api/?name=Sarratou+Diop&background=f59e0b&color=fff" alt="Sarratou Diop" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h5 class="font-heading font-bold text-dark-900">Sarratou Diop</h5>
+                            <span class="text-xs text-gray-500">Il y a 3 mois</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex text-brand-400 mb-4 gap-1 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed relative z-10">
+                        "J'ai fait appel à l'entreprise d'électricité générale CORAM. Vincent, le patron a été très réactif. Son travail est sérieux. Le courant est bien passé si je peux me permettre ce clin d'œil. Je le recommande vivement."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-50 pt-4">
+                        <img src="https://ui-avatars.com/api/?name=Pierre+Maigné&background=1e293b&color=fff" alt="Pierre Maigné" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h5 class="font-heading font-bold text-dark-900">Pierre Maigné</h5>
+                            <span class="text-xs text-gray-500">Il y a 3 mois</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow md:col-span-2 lg:col-span-1">
+                    <div class="flex text-brand-400 mb-4 gap-1 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed relative z-10">
+                        "Je fais appel à la société Coram pour effectuer des travaux de remplacement des luminaires et les changements d'équipements électriques. Leur travail est d'une très bonne qualité et très soigné."
+                    </p>
+                    <div class="flex items-center gap-4 border-t border-gray-50 pt-4">
+                        <img src="https://ui-avatars.com/api/?name=Simao+peinture&background=d97706&color=fff" alt="Simao peinture" class="w-12 h-12 rounded-full">
+                        <div>
+                            <h5 class="font-heading font-bold text-dark-900">Simao peinture</h5>
+                            <span class="text-xs text-gray-500">Il y a 9 mois</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="https://www.google.com/maps/place/?q=place_id:ChIJM5Dq_3zfDkgRCNoKL0N6hqo" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-dark-900 font-semibold hover:text-brand-600 transition-colors">
+                    <i class="fa-brands fa-google text-xl"></i> Voir tous nos avis sur Google
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-950 text-gray-400 border-t border-dark-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-8">
+                
+                <!-- Brand & About -->
+                <div>
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-lg bg-brand-500 flex items-center justify-center text-white text-xl">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h2 class="font-heading font-bold text-2xl text-white uppercase tracking-tight">Coram</h2>
+                    </div>
+                    <p class="mb-6 text-sm leading-relaxed">
+                        Votre artisan électricien de confiance à Rennes. Expertise, réactivité et finitions impeccables pour tous vos travaux d'électricité générale, dépannage et rénovation.
+                    </p>
+                    <a href="tel:0673293139" class="inline-flex items-center justify-center w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 px-4 rounded-xl transition-colors">
+                        <i class="fa-solid fa-phone mr-2"></i> 06 73 29 31 39
+                    </a>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-white font-heading font-semibold text-lg mb-6">Contact & Accès</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-brand-500"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <strong class="block text-white font-medium mb-1">Adresse</strong>
+                                2 Rue de la Volga<br>35200 Rennes, France
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-brand-500"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <strong class="block text-white font-medium mb-1">Téléphone</strong>
+                                <a href="tel:0673293139" class="hover:text-brand-400 transition-colors">06 73 29 31 39</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <div class="mt-1 text-brand-500"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <strong class="block text-white font-medium mb-1">Email</strong>
+                                <span class="text-sm">Sur demande téléphonique</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Opening Hours -->
+                <div>
+                    <h3 class="text-white font-heading font-semibold text-lg mb-6">Horaires d'ouverture</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li class="flex justify-between items-center border-b border-dark-800 pb-2">
+                            <span>Lundi</span>
+                            <span class="text-white">08:00 – 12:00, 13:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-dark-800 pb-2">
+                            <span>Mardi</span>
+                            <span class="text-white">08:00 – 12:00, 13:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-dark-800 pb-2">
+                            <span>Mercredi</span>
+                            <span class="text-white">08:00 – 12:00, 13:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-dark-800 pb-2">
+                            <span>Jeudi</span>
+                            <span class="text-white">08:00 – 12:00, 13:00 – 17:00</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-dark-800 pb-2">
+                            <span>Vendredi</span>
+                            <span class="text-white">08:00 – 12:00, 13:00 – 16:00</span>
+                        </li>
+                        <li class="flex justify-between items-center text-brand-400/70 pt-1">
+                            <span>Samedi - Dimanche</span>
+                            <span>Fermé</span>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="bg-black py-6">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2024 Coram Électricité. Tous droits réservés.</p>
+                <p class="mt-2 md:mt-0">Artisan Électricien basé à Rennes.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
